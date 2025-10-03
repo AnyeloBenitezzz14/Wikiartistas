@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WikiArtistas</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="artistaestilo.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+
+<header>
+  <div class="logo">
+    <a href="index.html">
+      <img src="IMG/Logo.png" alt="Logo WikiArtistas">
+    </a>
+  </div>
+
+  <div class="busqueda">
+    <input type="text" id="search" placeholder="Buscar artista o género..."> 
+    <button type="button">🔍</button>
+  </div>
+
+  <ul class="menu">
+    <!-- Acordeón Generos -->
+    <li class="dropdown">
+      <button class="dropbtn">Géneros</button>
+      <div class="dropdown-content">
+        <a href="rock.html">Rock</a>
+        <a href="pop.html">Pop</a>
+        <a href="rap.html">Rap / Hip-Hop</a>
+      </div>
+    </li>
+
+    <li><a href="index.html#Novedades">Novedades</a></li>
+    <li><a href="index.html#Contactenos">Contáctenos</a></li>
+    <li><a href="index.html#SobreNosotros">Sobre nosotros</a></li>
+  </ul>
+</header>
+
+
+<main>
+
+<!-- Info Artista -->
+<section class="info-artista">
+
+  <div class="artista-img">
+    <img src="IMG/guns and roses.jpg" alt="Foto del artista">
+  </div>
+
+  <div class="artista-info">
+    <h2>Guns N’ Roses – Biografía</h2>
+    <p>
+Guns N’ Roses es una banda de rock estadounidense formada en Los Ángeles en 1985 por Axl Rose, Slash, Duff McKagan, Izzy Stradlin y Steven Adler. Su estilo mezcla hard rock, heavy metal y blues, con una actitud rebelde que los convirtió en un fenómeno mundial.
+<br>
+<br>
+En 1987 lanzaron su álbum debut "Appetite for Destruction", que incluye himnos como Welcome to the Jungle, Sweet Child o’ Mine y Paradise City. Este disco vendió más de 30 millones de copias, convirtiéndose en uno de los más exitosos de la historia del rock.
+<br>
+<br>
+Su consagración llegó con los álbumes dobles "Use Your Illusion I & II" (1991), donde se encuentran temas icónicos como November Rain, Don’t Cry y Civil War. Sin embargo, el éxito estuvo acompañado de excesos, controversias y tensiones internas que llevaron a la salida de varios miembros originales.
+<br>
+<br>
+Tras años de silencio y cambios de formación, en 2008 Axl Rose publicó "Chinese Democracy", un disco esperado por más de una década. Aunque no alcanzó el impacto de sus trabajos clásicos, mantuvo a la banda en el mapa.
+<br>
+<br>
+En 2016, Axl, Slash y Duff sorprendieron al mundo reuniéndose para la gira "Not in This Lifetime...", que se convirtió en una de las más exitosas de la historia. Desde entonces, Guns N’ Roses sigue girando y lanzando nueva música.
+
+Hoy, con más de 100 millones de discos vendidos, son considerados una de las últimas leyendas vivientes del rock.
+    </p>
+
+    <div class="artista-redes">
+      <a href="#" target="_blank"><i class="fab fa-facebook-f"></i></a>
+      <a href="#" target="_blank"><i class="fab fa-twitter"></i></a>
+      <a href="#" target="_blank"><i class="fab fa-instagram"></i></a>
+      <a href="#" target="_blank"><i class="fab fa-youtube"></i></a>
+    </div>
+  </div>
+
+</section>
+
+<section class="albums-carousel py-5">
+  <div class="container">
+    <h2 class="text-center mb-4">Álbumes de Guns N' Roses</h2>
+    
+    <div id="gunsCarousel" class="carousel slide" data-bs-ride="carousel">
+      <div class="carousel-inner">
+
+        <!-- Album 1 -->
+        <div class="carousel-item active">
+          <div class="card mx-auto" style="max-width: 300px;">
+            <img src="IMG/appetite.jfif" class="card-img-top" alt="Appetite for Destruction">
+            <div class="card-body text-center">
+              <h5 class="card-title">Appetite for Destruction (1987)</h5>
+              <p class="card-text">El debut más vendido de la historia, con himnos como "Welcome to the Jungle" y "Sweet Child o’ Mine".</p>
+              <a href="https://open.spotify.com/album/3I9Z1nDCL4E0cP62flcbI5" target="_blank" class="btn btn-dark">🎧 Spotify</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Album 2 -->
+        <div class="carousel-item">
+          <div class="card mx-auto" style="max-width: 300px;">
+            <img src="IMG/GNRlies.jfif" class="card-img-top" alt="G N' R Lies">
+            <div class="card-body text-center">
+              <h5 class="card-title">G N' R Lies (1988)</h5>
+              <p class="card-text">Un disco con mezcla de acústico y eléctrico que mostró otra faceta de la banda.</p>
+              <a href="https://open.spotify.com/album/0Odfm1fIPUQzvJu5sZj7cR" target="_blank" class="btn btn-dark">🎧 Spotify</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Album 3 -->
+        <div class="carousel-item">
+          <div class="card mx-auto" style="max-width: 300px;">
+            <img src="IMG/GnR--UseYourIllusion1.jpg" class="card-img-top" alt="Use Your Illusion I">
+            <div class="card-body text-center">
+              <h5 class="card-title">Use Your Illusion I (1991)</h5>
+              <p class="card-text">Incluye clásicos como "November Rain" y "Don’t Cry", mostrando la ambición musical de la banda.</p>
+              <a href="https://open.spotify.com/album/0CxPbTRARqKUYighiEY9Sz" target="_blank" class="btn btn-dark">🎧 Spotify</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Album 4 -->
+        <div class="carousel-item">
+          <div class="card mx-auto" style="max-width: 300px;">
+            <img src="IMG/UseII.jfif" class="card-img-top" alt="Use Your Illusion II">
+            <div class="card-body text-center">
+              <h5 class="card-title">Use Your Illusion II (1991)</h5>
+              <p class="card-text">Más oscuro y político, con temas como "Civil War" y "You Could Be Mine".</p>
+              <a href="https://open.spotify.com/album/5w3fDqUG9MdGzjKUi7z6Gt" target="_blank" class="btn btn-dark">🎧 Spotify</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Album 5 -->
+        <div class="carousel-item">
+          <div class="card mx-auto" style="max-width: 300px;">
+            <img src="IMG/spagueti.jfif" class="card-img-top" alt="The Spaghetti Incident?">
+            <div class="card-body text-center">
+              <h5 class="card-title">The Spaghetti Incident? (1993)</h5>
+              <p class="card-text">Un disco de covers punk y glam, homenajeando a las influencias de la banda.</p>
+              <a href="https://open.spotify.com/album/3x2Vdbe5q2NDRcQ9qZKu6F" target="_blank" class="btn btn-dark">🎧 Spotify</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Album 6 -->
+        <div class="carousel-item">
+          <div class="card mx-auto" style="max-width: 300px;">
+            <img src="IMG/Chinese.jfif" class="card-img-top" alt="Chinese Democracy">
+            <div class="card-body text-center">
+              <h5 class="card-title">Chinese Democracy (2008)</h5>
+              <p class="card-text">Tras años de espera, un álbum experimental y moderno liderado por Axl Rose.</p>
+              <a href="https://open.spotify.com/album/0ObcyC1u6Q7LJcD1K3e27R" target="_blank" class="btn btn-dark">🎧 Spotify</a>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Controles -->
+      <button class="carousel-control-prev" type="button" data-bs-target="#gunsCarousel" data-bs-slide="prev">
+        <span class="carousel-control-prev-icon bg-dark rounded-circle p-3" aria-hidden="true"></span>
+        <span class="visually-hidden">Anterior</span>
+      </button>
+      <button class="carousel-control-next" type="button" data-bs-target="#gunsCarousel" data-bs-slide="next">
+        <span class="carousel-control-next-icon bg-dark rounded-circle p-3" aria-hidden="true"></span>
+        <span class="visually-hidden">Siguiente</span>
+      </button>
+    </div>
+  </div>
+</section>
+
+
+<section class="premios">
+  <h2>Premios y Reconocimientos</h2>
+
+  <div class="premios-container">
+    <!-- Premio 1 -->
+    <div class="premio-card">
+      <img src="IMG/Grammy.webp" alt="Grammy" />
+      <h3>4</h3>
+      <p>Nominaciones a los Grammy</p>
+    </div>
+
+    <!-- Premio 2 -->
+    <div class="premio-card">
+      <img src="IMG/AMAs.avif" alt="American Music Awards" />
+      <h3>4</h3>
+      <p>American Music Awards</p>
+    </div>
+
+    <!-- Premio 3 -->
+    <div class="premio-card">
+      <img src="IMG/Mtv.webp" alt="MTV Video Music Awards" />
+      <h3>9</h3>
+      <p>MTV Video Music Awards</p>
+    </div>
+
+    <!-- Premio 4 -->
+    <div class="premio-card">
+      <img src="IMG/wma.png" alt="World Music Awards" />
+      <h3>2</h3>
+      <p>World Music Awards</p>
+    </div>
+
+    <!-- Premio 5 -->
+    <div class="premio-card">
+      <img src="IMG/hall.jpg" alt="Rock and Roll Hall of Fame" />
+      <h3>1</h3>
+      <p>Inducción al Rock & Roll Hall of Fame (2012)</p>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="footer">
+  <div class="footer-logo">
+    <img src="IMG/Logo.png" alt="Logo" />
+  </div>
+
+  <div class="footer-info">
+    <p>&copy; 2025 WikiArtistas. Todos los derechos reservados.</p>
+    <p>Contáctenos: Wiki.artistas227@gmail.com</p>
+  </div>
+
+  <div class="footer-redes">
+    <a href="#" target="_blank"><i class="fab fa-facebook-f"></i></a>
+    <a href="#" target="_blank"><i class="fab fa-twitter"></i></a>
+    <a href="#" target="_blank"><i class="fab fa-instagram"></i></a>
+    <a href="#" target="_blank"><i class="fab fa-linkedin-in"></i></a>
+  </div>
+</footer>
+
+
+<script>
+    const input = document.getElementById("search");
+    const elementos = document.querySelectorAll(".section"); // selecciona todos los bloques de texto
+
+    input.addEventListener("keyup", () => {
+      const filtro = input.value.toLowerCase();
+
+      elementos.forEach(el => {
+        const texto = el.textContent.toLowerCase();
+        el.style.display = texto.includes(filtro) ? "" : "none";
+      });
+    });
+  </script>
+</body>
+</html>

@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WikiArtistas</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="artistaestilo.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+
+<header>
+  <div class="logo">
+    <a href="index.html">
+      <img src="IMG/Logo.png" alt="Logo WikiArtistas">
+    </a>
+  </div>
+
+  <div class="busqueda">
+    <input type="text" id="search" placeholder="Buscar artista o género..."> 
+    <button type="button">🔍</button>
+  </div>
+
+  <ul class="menu">
+    <!-- Acordeón Generos -->
+    <li class="dropdown">
+      <button class="dropbtn">Géneros</button>
+      <div class="dropdown-content">
+        <a href="rock.html">Rock</a>
+        <a href="pop.html">Pop</a>
+        <a href="rap.html">Rap / Hip-Hop</a>
+      </div>
+    </li>
+
+    <li><a href="index.html#Novedades">Novedades</a></li>
+    <li><a href="index.html#Contactenos">Contáctenos</a></li>
+    <li><a href="index.html#SobreNosotros">Sobre nosotros</a></li>
+  </ul>
+</header>
+
+
+<main>
+
+<!-- Info Artista -->
+<section class="info-artista">
+
+  <div class="artista-img">
+    <img src="IMG/MichaelJackson.jpg" alt="Foto del artista">
+  </div>
+
+  <div class="artista-info">
+    <h2>Michael Jackson - El Rey del Pop</h2>
+  
+  <p>
+    Michael Joseph Jackson nació el 29 de agosto de 1958 en Gary, Indiana (Estados Unidos). 
+    Desde muy pequeño mostró un gran talento musical y artístico, lo que lo llevó a formar 
+    parte de la agrupación familiar <strong>The Jackson 5</strong>, con quienes alcanzó fama internacional 
+    en la década de 1960.
+  </p>
+
+  <p>
+    En los años 80, Jackson inició su carrera como solista y se convirtió en el 
+    <strong>"Rey del Pop"</strong>. Su álbum <em>Thriller</em> (1982) es el disco más vendido de la historia, 
+    con éxitos como “Billie Jean”, “Beat It” y la icónica canción que le da nombre. 
+    Además, revolucionó el mundo del espectáculo con videoclips innovadores y su famoso 
+    paso de baile, el <em>moonwalk</em>.
+  </p>
+
+  <p>
+    Durante su carrera, Michael Jackson no solo fue reconocido por su música, sino también 
+    por su capacidad de transformar los conciertos en verdaderos espectáculos visuales. 
+    Discos como <em>Bad</em> (1987), <em>Dangerous</em> (1991) y <em>HIStory</em> (1995) reafirmaron su legado 
+    como uno de los artistas más influyentes de todos los tiempos.
+  </p>
+
+  <p>
+    A lo largo de su vida, Jackson también se destacó por su compromiso con causas humanitarias, 
+    apoyando organizaciones benéficas y utilizando su fama para promover mensajes de paz y unidad. 
+    Sin embargo, su vida personal estuvo marcada por controversias y problemas legales.
+  </p>
+
+  <p>
+    Michael Jackson falleció el 25 de junio de 2009 en Los Ángeles, California, dejando 
+    un vacío irreemplazable en la música. Su legado sigue vivo, siendo recordado como 
+    una de las figuras más importantes y revolucionarias en la historia del pop y la cultura popular.
+  </p>
+
+    <div class="artista-redes">
+      <a href="#" target="_blank"><i class="fab fa-facebook-f"></i></a>
+      <a href="#" target="_blank"><i class="fab fa-twitter"></i></a>
+      <a href="#" target="_blank"><i class="fab fa-instagram"></i></a>
+      <a href="#" target="_blank"><i class="fab fa-youtube"></i></a>
+    </div>
+  </div>
+
+</section>
+
+<section class="albums-carousel py-5">
+  <div class="container">
+    <h2 class="text-center mb-4">Álbumes de Michael Jackson</h2>
+    
+    <div id="gunsCarousel" class="carousel slide" data-bs-ride="carousel">
+      <div class="carousel-inner">
+
+        <!-- Album 1 -->
+        <div class="carousel-item active">
+          <div class="card mx-auto" style="max-width: 300px;">
+            <img src="IMG/got.jfif" class="card-img-top" alt="got">
+            <div class="card-body text-center">
+              <h5 class="card-title">Got to Be There (1972)</h5>
+              <p class="card-text">Primer álbum solista de Michael, lanzado cuando aún formaba parte de los Jackson 5. Mezcla soul y pop juvenil, con éxitos como Got to Be There y Rockin’ Robin. </p>
+              <a href="https://open.spotify.com/album/3I9Z1nDCL4E0cP62flcbI5" target="_blank" class="btn btn-dark">🎧 Spotify</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Album 2 -->
+        <div class="carousel-item">
+          <div class="card mx-auto" style="max-width: 300px;">
+            <img src="IMG/BenMichaelJackson.jpg" class="card-img-top" alt="Ben">
+            <div class="card-body text-center">
+              <h5 class="card-title">Ben (1972)</h5>
+              <p class="card-text">Segundo disco, con un tono más maduro. Su mayor éxito fue la balada Ben, tema principal de una película sobre una rata, que se convirtió en su primer #1 en solitario.</p>
+              <a href="https://open.spotify.com/album/0Odfm1fIPUQzvJu5sZj7cR" target="_blank" class="btn btn-dark">🎧 Spotify</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Album 3 -->
+        <div class="carousel-item">
+          <div class="card mx-auto" style="max-width: 300px;">
+            <img src="IMG/MusicAM.jfif" class="card-img-top" alt="Music">
+            <div class="card-body text-center">
+              <h5 class="card-title">Music & Me (1973)</h5>
+              <p class="card-text">Tercer álbum, menos promocionado, con un sonido soul y R&B suave. Refleja la transición de Michael de estrella infantil a adolescente.</p>
+              <a href="https://open.spotify.com/album/0CxPbTRARqKUYighiEY9Sz" target="_blank" class="btn btn-dark">🎧 Spotify</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Album 4 -->
+        <div class="carousel-item">
+          <div class="card mx-auto" style="max-width: 300px;">
+            <img src="IMG/forever.jfif" class="card-img-top" alt="forever">
+            <div class="card-body text-center">
+              <h5 class="card-title">Forever, Michael (1975)</h5>
+              <p class="card-text">Último disco con Motown. Presenta un sonido más refinado y adolescente, preparando el camino hacia su independencia artística.</p>
+              <a href="https://open.spotify.com/album/5w3fDqUG9MdGzjKUi7z6Gt" target="_blank" class="btn btn-dark">🎧 Spotify</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Album 5 -->
+        <div class="carousel-item">
+          <div class="card mx-auto" style="max-width: 300px;">
+            <img src="IMG/Off the Wall.webp" class="card-img-top" alt="Off">
+            <div class="card-body text-center">
+              <h5 class="card-title">Off the Wall (1979)</h5>
+              <p class="card-text">Primer gran éxito adulto. Mezcla disco, funk y R&B con temas icónicos como Don’t Stop ’Til You Get Enough y Rock with You. Marcó su despegue mundial como solista.</p>
+              <a href="https://open.spotify.com/album/3x2Vdbe5q2NDRcQ9qZKu6F" target="_blank" class="btn btn-dark">🎧 Spotify</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Album 6 -->
+        <div class="carousel-item">
+          <div class="card mx-auto" style="max-width: 300px;">
+            <img src="IMG/Thriller.png" class="card-img-top" alt="Thriller">
+            <div class="card-body text-center">
+              <h5 class="card-title">Thriller (1982)</h5>
+              <p class="card-text">El álbum más vendido de la historia. Incluye clásicos como Billie Jean, Beat It y Thriller. Revolucionó la música pop y la industria de los videoclips.</p>
+              <a href="https://open.spotify.com/album/0ObcyC1u6Q7LJcD1K3e27R" target="_blank" class="btn btn-dark">🎧 Spotify</a>
+            </div>
+          </div>
+        </div>
+        
+        <!-- Album 7-->
+        <div class="carousel-item">
+          <div class="card mx-auto" style="max-width: 300px;">
+            <img src="IMG/Bad.webp" class="card-img-top" alt="Bad">
+            <div class="card-body text-center">
+              <h5 class="card-title">Bad (1987)</h5>
+              <p class="card-text">Más agresivo y experimental, combina pop, rock y funk. Fue el primer álbum en colocar 5 sencillos en el #1 del Billboard Hot 100, con canciones como Bad, Smooth Criminal y Man in the Mirror.</p>
+              <a href="https://open.spotify.com/album/0ObcyC1u6Q7LJcD1K3e27R" target="_blank" class="btn btn-dark">🎧 Spotify</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Album 8 -->
+        <div class="carousel-item">
+          <div class="card mx-auto" style="max-width: 300px;">
+            <img src="IMG/Dangerous.jfif" class="card-img-top" alt="Dangerous">
+            <div class="card-body text-center">
+              <h5 class="card-title">Dangerous (1991)</h5>
+              <p class="card-text">Incorpora new jack swing y sonidos más urbanos. Éxitos como Black or White y Remember the Time. Consolidó su imagen de “Rey del Pop” en los 90s.</p>
+              <a href="https://open.spotify.com/album/0ObcyC1u6Q7LJcD1K3e27R" target="_blank" class="btn btn-dark">🎧 Spotify</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Album 9 -->
+        <div class="carousel-item">
+          <div class="card mx-auto" style="max-width: 300px;">
+            <img src="IMG/MJ-HIStory.jpg" class="card-img-top" alt="HIStory">
+            <div class="card-body text-center">
+              <h5 class="card-title">HIStory: Past, Present and Future, Book I (1995)</h5>
+              <p class="card-text">Doble álbum: el primer disco recopila sus grandes éxitos; el segundo incluye material nuevo con un tono más personal y crítico, como Scream, They Don’t Care About Us y Earth Song.</p>
+              <a href="https://open.spotify.com/album/0ObcyC1u6Q7LJcD1K3e27R" target="_blank" class="btn btn-dark">🎧 Spotify</a>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Controles -->
+      <button class="carousel-control-prev" type="button" data-bs-target="#gunsCarousel" data-bs-slide="prev">
+        <span class="carousel-control-prev-icon bg-dark rounded-circle p-3" aria-hidden="true"></span>
+        <span class="visually-hidden">Anterior</span>
+      </button>
+      <button class="carousel-control-next" type="button" data-bs-target="#gunsCarousel" data-bs-slide="next">
+        <span class="carousel-control-next-icon bg-dark rounded-circle p-3" aria-hidden="true"></span>
+        <span class="visually-hidden">Siguiente</span>
+      </button>
+    </div>
+  </div>
+</section>
+
+
+<section class="premios">
+  <h2>Premios y Reconocimientos</h2>
+
+  <div class="premios-container">
+    <!-- Premio 1 -->
+    <div class="premio-card">
+      <img src="IMG/Grammy.webp" alt="Grammy" />
+      <h3>13</h3>
+      <p>Premios Grammys ganados</p>
+    </div>
+
+    <!-- Premio 2 -->
+    <div class="premio-card">
+      <img src="IMG/AMAs.avif" alt="American Music Awards" />
+      <h3>26</h3>
+      <p>American Music Awards</p>
+    </div>
+
+    <!-- Premio 3 -->
+    <div class="premio-card">
+      <img src="IMG/billboard.png" alt="Billboard">
+      <h3>9</h3>
+      <p>Billboard Music Awards:</p>
+    </div>
+
+    <!-- Premio 4 -->
+    <div class="premio-card">
+      <img src="IMG/wma.png" alt="World Music Awards" />
+      <h3>2</h3>
+      <p>World Music Awards</p>
+    </div>
+
+    <!-- Premio 5 -->
+    <div class="premio-card">
+      <img src="IMG/hall.jpg" alt="Rock and Roll Hall of Fame" />
+      <h3>2</h3>
+      <p>Inducción al Rock & Roll Hall of Fame </p>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="footer">
+  <div class="footer-logo">
+    <img src="IMG/Logo.png" alt="Logo" />
+  </div>
+
+  <div class="footer-info">
+    <p>&copy; 2025 WikiArtistas. Todos los derechos reservados.</p>
+    <p>Contáctenos: Wiki.artistas227@gmail.com</p>
+  </div>
+
+  <div class="footer-redes">
+    <a href="#" target="_blank"><i class="fab fa-facebook-f"></i></a>
+    <a href="#" target="_blank"><i class="fab fa-twitter"></i></a>
+    <a href="#" target="_blank"><i class="fab fa-instagram"></i></a>
+    <a href="#" target="_blank"><i class="fab fa-linkedin-in"></i></a>
+  </div>
+</footer>
+
+
+<script>
+    const input = document.getElementById("search");
+    const elementos = document.querySelectorAll(".section"); // selecciona todos los bloques de texto
+
+    input.addEventListener("keyup", () => {
+      const filtro = input.value.toLowerCase();
+
+      elementos.forEach(el => {
+        const texto = el.textContent.toLowerCase();
+        el.style.display = texto.includes(filtro) ? "" : "none";
+      });
+    });
+  </script>
+</body>
+</html>

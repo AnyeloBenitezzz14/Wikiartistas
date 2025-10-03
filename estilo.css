@@ -1,0 +1,426 @@
+*{
+    margin: 0;
+    padding: 0;
+    font-family: 'Poppins', sans-serif;
+    box-sizing: border-box;
+}
+
+header {
+    background-color: #f5f5f5;
+    color: white;
+    display: grid; 
+    grid-template-columns: auto 1fr;
+    grid-template-rows: auto auto;
+    gap: 10px; 
+}
+
+
+.busqueda {
+    display: flex;
+    align-items: center;
+    background: white;
+    border-radius: 25px;
+    padding: 8px 15px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+    max-width: 50%;
+    max-height: 30%;
+    margin:5%;
+    margin-left: 34%;
+    
+}
+
+.busqueda input {
+    cursor: text;
+    border: none;
+    outline: none;
+    flex: 1;
+    font-size: 16px;
+    padding: 5px;
+}
+
+.busqueda button {
+    background: #72b138;
+    border: none;
+    color: white;
+    padding: 8px 12px;
+    border-radius: 20px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: background 0.3s;
+}
+
+
+.busqueda button:hover {
+    background: #ff6b35;
+}
+
+.logo img {
+    width: 150px;
+    height: 150px;
+    margin:5%;
+    margin-left: 30%;
+}
+
+.menu {
+  list-style: none;
+  display: flex;
+  justify-content: space-evenly;
+  align-items: center;
+  background-color: #27638b;
+  padding: 10px 0;
+  grid-column: 1 / span 2;
+  margin: 0;
+}
+
+.menu li {
+  position: relative;
+}
+
+.menu a, .dropbtn {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+  padding: 10px 15px;
+  display: block;
+  cursor: pointer;
+  border: none;
+  background: none;
+  font-size: 1rem;
+}
+
+.menu a:hover, .dropbtn:hover {
+  background-color: #1DB954;
+  border-radius: 5px;
+}
+
+/* Estilo del acordeón */
+.dropdown-content {
+  display: none;
+  position: absolute;
+  background-color: #152a41;
+  min-width: 160px;
+  border-radius: 5px;
+  z-index: 1;
+}
+
+.dropdown-content a {
+  color: white;
+  padding: 10px;
+  text-decoration: none;
+  display: block;
+}
+
+.dropdown-content a:hover {
+  background-color: #1DB954;
+}
+
+.dropdown:hover .dropdown-content {
+  display: block;
+}
+
+/* Estilos para los elementos del main */
+
+.bienvenida {
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    padding: 5%;
+}
+
+.bienvenida h2{
+    font-size: 2.5em;
+    margin-bottom: 5%;
+}
+
+.Novedades {
+  height: 100vh;
+  padding-block: 5%;
+  display: grid;
+  grid-template-columns: 1fr 1fr; 
+  gap: 30px; 
+  background-color:#392658;
+}
+
+
+.titulo-albums,
+.titulo-lanzamiento {
+  color: white;
+  font-size: 1.5em;
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+
+.releases-albums,
+.releases {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr); 
+  gap: 15px;
+  padding: 0 5%;
+  grid-row: 2;
+}
+
+
+.album {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  background: #fff;
+  border-radius: 9px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+  overflow: hidden;
+  text-align: center;
+  margin: 0;
+  transition: transform 0.3s;
+  min-width: 190px;
+  min-height: 220px; 
+}
+
+.album img {
+  width: 100%;
+  height: 150px;
+  object-fit: cover;
+}
+
+.album h3 {
+  margin: 6px 0 3px;
+  font-size: 0.9rem; 
+}
+
+.album p {
+  font-size: 0.75rem;
+  padding: 0 6px 8px;
+}
+
+.album .btn { display: inline-block; 
+    margin-bottom: 12px; 
+    padding: 6px 14px; 
+    background: #1DB954; 
+    color: #fff; 
+    text-decoration: none;
+    border-radius: 20px;
+    font-size: 0.8rem; 
+    font-weight: 500; 
+    transition: background 0.3s; 
+} 
+.album .btn:hover {
+     background: #14833b; 
+    }
+
+.Contactenos {
+  height: 100vh;
+  display: grid;
+  grid-template-columns: 1fr 1fr; 
+  gap: 20px;
+  padding: 40px;
+  background-color: #392658;
+  align-items: center; 
+}
+
+.texto-contacto {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  text-align: left;
+    color: #ffffff;
+}
+
+.texto-contacto h2 {
+  margin-bottom: 15px;
+  font-size: 1.8rem;
+  color: #ffffff;
+}
+
+.mensaje {
+  display: flex;
+  justify-content: center;
+  align-items: center;    
+}
+
+.formulario {
+  display: flex;
+  flex-direction: column;
+  width: 80%;
+}
+
+.form-group {
+  margin-bottom: 15px;
+}
+
+.form-control {
+  width: 100%;
+  padding: 12px;
+  resize: none;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 1rem;
+}
+
+.btn-enviar {
+  background-color: #1DB954;
+  color: #fff;
+  border: none;
+  padding: 12px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: background 0.3s ease;
+}
+
+.btn-enviar:hover {
+  background-color: #e55a2b;
+}
+
+.footer {
+  display: grid;
+  grid-template-columns: 1fr 2fr 1fr; /* logo - info - redes */
+  align-items: center;
+  background-color: #333;
+  color: #fff;
+  padding: 20px 40px;
+  gap: 20px;
+  height: 25vh;
+}
+
+.footer-logo img {
+  max-height: 50px;
+}
+
+.footer-info {
+  text-align: center;
+  font-size: 0.9rem;
+  line-height: 1.5;
+}
+
+.footer-redes {
+  display: flex;
+  justify-content: flex-end;
+  gap: 15px;
+}
+
+.footer-redes a {
+  color: #fff;
+  font-size: 1.4rem;
+  transition: color 0.3s ease, transform 0.2s ease;
+}
+
+.footer-redes a:hover {
+  color: #1DB954;
+  transform: scale(1.1);
+}
+
+
+
+/* Tablets (pantallas medianas) */
+@media (max-width: 1024px) {
+  .busqueda {
+    max-width: 70%;
+    margin: 15px auto;
+  }
+
+  .logo img {
+    width: 120px;
+    height: 120px;
+    margin-left: 0;
+  }
+
+  .Novedades {
+    grid-template-columns: 1fr; 
+    height: auto;
+  }
+
+  .releases, .releases-albums {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+  }
+
+  .Contactenos {
+    grid-template-columns: 1fr;
+    height: auto;
+    padding: 20px;
+    text-align: center;
+  }
+
+  .texto-contacto {
+    align-items: center;
+    text-align: center;
+  }
+
+  .footer {
+    grid-template-columns: 1fr;
+    text-align: center;
+    height: auto;
+    padding: 30px 20px;
+    gap: 15px;
+  }
+
+  .footer-redes {
+    justify-content: center;
+  }
+}
+
+/* Móviles (pantallas pequeñas) */
+@media (max-width: 768px) {
+  header {
+    grid-template-columns: 1fr;
+    grid-template-rows: auto auto auto;
+    text-align: center;
+  }
+
+  .busqueda {
+    max-width: 90%;
+  }
+
+  .menu {
+    flex-direction: column;
+    gap: 5px;
+  }
+
+  .releases, .releases-albums {
+    grid-template-columns: 1fr;
+  }
+
+  .album img {
+    height: 200px;
+  }
+
+  .bienvenida h2 {
+    font-size: 2rem;
+  }
+}
+
+/* Celulares muy pequeños */
+@media (max-width: 480px) {
+  .logo img {
+    width: 90px;
+    height: 90px;
+  }
+
+  .busqueda input {
+    font-size: 14px;
+  }
+
+  .busqueda button {
+    padding: 6px 10px;
+    font-size: 14px;
+  }
+
+  .album h3 {
+    font-size: 0.85rem;
+  }
+
+  .album p {
+    font-size: 0.7rem;
+  }
+
+  .btn-enviar {
+    padding: 10px;
+    font-size: 0.9rem;
+  }
+
+  .footer-info {
+    font-size: 0.8rem;
+  }
+}

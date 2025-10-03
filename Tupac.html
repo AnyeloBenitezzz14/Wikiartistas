@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WikiArtistas</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="artistaestilo.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+
+<header>
+  <div class="logo">
+    <a href="index.html">
+      <img src="IMG/Logo.png" alt="Logo WikiArtistas">
+    </a>
+  </div>
+
+  <div class="busqueda">
+    <input type="text" id="search" placeholder="Buscar artista o género..."> 
+    <button type="button">🔍</button>
+  </div>
+
+  <ul class="menu">
+    <!-- Acordeón Generos -->
+    <li class="dropdown">
+      <button class="dropbtn">Géneros</button>
+      <div class="dropdown-content">
+        <a href="rock.html">Rock</a>
+        <a href="pop.html">Pop</a>
+        <a href="rap.html">Rap / Hip-Hop</a>
+      </div>
+    </li>
+
+    <li><a href="index.html#Novedades">Novedades</a></li>
+    <li><a href="index.html#Contactenos">Contáctenos</a></li>
+    <li><a href="index.html#SobreNosotros">Sobre nosotros</a></li>
+  </ul>
+</header>
+
+
+<main>
+
+<!-- Info Artista -->
+<section class="info-artista">
+
+  <div class="artista-img">
+    <img src="IMG/2pac.webp" alt="Foto del artista">
+  </div>
+
+  <div class="artista-info">
+    <h2>Tupac – Biografía</h2>
+    <p>
+<p>Tupac Amaru Shakur nació el 16 de junio de 1971 en Nueva York. Fue un rapero, actor y activista social que se convirtió en una de las figuras más influyentes de la música y la cultura hip hop.</p>
+
+<p>Su carrera comenzó a principios de los años noventa con el álbum <em>2Pacalypse Now</em>, en el que abordaba temas de injusticia social, racismo y violencia en los barrios marginales de Estados Unidos. Estas letras lo posicionaron rápidamente como una voz de protesta y conciencia.</p>
+
+<p>Durante su trayectoria lanzó discos que marcaron época, como <em>Me Against the World</em> y el icónico <em>All Eyez on Me</em>, considerado el primer álbum doble de rap en la historia. Sus canciones combinaban crudeza callejera con reflexiones personales, mostrando tanto su lado vulnerable como su carácter desafiante.</p>
+
+<p>Más allá de la música, Tupac también participó en el cine y fue conocido por su personalidad intensa y sus conflictos con otros artistas, lo que lo mantuvo en el centro de la atención mediática. </p>
+
+<p>El 7 de septiembre de 1996 fue víctima de un tiroteo en Las Vegas y falleció seis días después, con tan solo 25 años. Su muerte lo convirtió en un símbolo cultural y en una leyenda del rap, cuyo legado sigue vivo a través de su obra y de los álbumes publicados tras su fallecimiento.</p>
+
+</section>
+
+<section class="albums-carousel py-5">
+  <div class="container">
+    <h2 class="text-center mb-4">Álbumes de Tupac</h2>
+    
+    <div id="gunsCarousel" class="carousel slide" data-bs-ride="carousel">
+      <div class="carousel-inner">
+
+        <!-- Album 1 -->
+        <div class="carousel-item active">
+          <div class="card mx-auto" style="max-width: 300px;">
+            <img src="IMG/2Pacalypse.jfif" class="card-img-top" alt="2Pacalypse">
+            <div class="card-body text-center">
+              <h5 class="card-title">2Pacalypse Now(1991)</h5>
+              <p class="card-text">Su álbum debut. Con letras crudas sobre violencia policial, racismo y desigualdad social, lo consolidó como una voz rebelde y comprometida con la realidad afroamericana.</p>
+              <a href="https://open.spotify.com/album/3I9Z1nDCL4E0cP62flcbI5" target="_blank" class="btn btn-dark">🎧 Spotify</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Album 2 -->
+        <div class="carousel-item">
+          <div class="card mx-auto" style="max-width: 300px;">
+            <img src="IMG/Strictly.jfif" class="card-img-top" alt="Strictly">
+            <div class="card-body text-center">
+              <h5 class="card-title">Strictly 4 My N.I.G.G.A.Z... (1993)</h5>
+              <p class="card-text">Más político y combativo, pero con un sonido más pulido. Incluye temas icónicos como Keep Ya Head Up y I Get Around, mostrando tanto su lado consciente como su faceta fiestera.</p>
+              <a href="https://open.spotify.com/album/0Odfm1fIPUQzvJu5sZj7cR" target="_blank" class="btn btn-dark">🎧 Spotify</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Album 3 -->
+        <div class="carousel-item">
+          <div class="card mx-auto" style="max-width: 300px;">
+            <img src="IMG/Me Against the -World.jfif" class="card-img-top" alt="Me Against the World">
+            <div class="card-body text-center">
+              <h5 class="card-title">Me Against the World (1995)</h5>
+              <p class="card-text">Lanzado mientras estaba en prisión. Es un trabajo introspectivo y oscuro, considerado uno de sus mejores discos, con himnos como Dear Mama y So Many Tears.</p>
+              <a href="https://open.spotify.com/album/0CxPbTRARqKUYighiEY9Sz" target="_blank" class="btn btn-dark">🎧 Spotify</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Album 4 -->
+        <div class="carousel-item">
+          <div class="card mx-auto" style="max-width: 300px;">
+            <img src="IMG/all-eyes.jfif" class="card-img-top" alt="All Eyez on Me">
+            <div class="card-body text-center">
+              <h5 class="card-title">All Eyez on Me (1996)</h5>
+              <p class="card-text">El primer álbum doble de rap en la historia. Es su disco más exitoso y comercial, lleno de clásicos como California Love y Ambitionz Az a Ridah. Representa su vida de excesos, fama y conflictos.</p>
+              <a href="https://open.spotify.com/album/5w3fDqUG9MdGzjKUi7z6Gt" target="_blank" class="btn btn-dark">🎧 Spotify</a>
+            </div>
+          </div>
+        </div>
+
+    
+      <!-- Controles -->
+      <button class="carousel-control-prev" type="button" data-bs-target="#gunsCarousel" data-bs-slide="prev">
+        <span class="carousel-control-prev-icon bg-dark rounded-circle p-3" aria-hidden="true"></span>
+        <span class="visually-hidden">Anterior</span>
+      </button>
+      <button class="carousel-control-next" type="button" data-bs-target="#gunsCarousel" data-bs-slide="next">
+        <span class="carousel-control-next-icon bg-dark rounded-circle p-3" aria-hidden="true"></span>
+        <span class="visually-hidden">Siguiente</span>
+      </button>
+    </div>
+  </div>
+</section>
+
+
+<section class="premios">
+  <h2>Premios y Reconocimientos</h2>
+
+  <div class="premios-container">
+    <!-- Premio 1 -->
+    <div class="premio-card">
+      <img src="IMG/Grammy.webp" alt="Grammy" />
+      <h3>0</h3>
+      <p>Nominaciones a los Grammy</p>
+    </div>
+
+    <!-- Premio 2 -->
+    <div class="premio-card">
+      <img src="IMG/AMAs.avif" alt="American Music Awards" />
+      <h3>1</h3>
+      <p>American Music Awards</p>
+    </div>
+
+    <!-- Premio 3 -->
+    <div class="premio-card">
+      <img src="IMG/Mtv.webp" alt="MTV Video Music Awards" />
+      <h3>0</h3>
+      <p>MTV Video Music Awards</p>
+    </div>
+
+    <!-- Premio 4 -->
+    <div class="premio-card">
+      <img src="IMG/wma.png" alt="World Music Awards" />
+      <h3>0</h3>
+      <p>World Music Awards</p>
+    </div>
+
+    <!-- Premio 5 -->
+    <div class="premio-card">
+      <img src="IMG/hall.jpg" alt="Rock and Roll Hall of Fame" />
+      <h3>1</h3>
+      <p>Inducción al Rock & Roll Hall of fame</p>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="footer">
+  <div class="footer-logo">
+    <img src="IMG/Logo.png" alt="Logo" />
+  </div>
+
+  <div class="footer-info">
+    <p>&copy; 2025 WikiArtistas. Todos los derechos reservados.</p>
+    <p>Contáctenos: Wiki.artistas227@gmail.com</p>
+  </div>
+
+  <div class="footer-redes">
+    <a href="#" target="_blank"><i class="fab fa-facebook-f"></i></a>
+    <a href="#" target="_blank"><i class="fab fa-twitter"></i></a>
+    <a href="#" target="_blank"><i class="fab fa-instagram"></i></a>
+    <a href="#" target="_blank"><i class="fab fa-linkedin-in"></i></a>
+  </div>
+</footer>
+
+
+<script>
+    const input = document.getElementById("search");
+    const elementos = document.querySelectorAll(".section"); // selecciona todos los bloques de texto
+
+    input.addEventListener("keyup", () => {
+      const filtro = input.value.toLowerCase();
+
+      elementos.forEach(el => {
+        const texto = el.textContent.toLowerCase();
+        el.style.display = texto.includes(filtro) ? "" : "none";
+      });
+    });
+  </script>
+</body>
+</html>

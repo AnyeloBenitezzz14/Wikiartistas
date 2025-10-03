@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WikiArtistas</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="estilogenero.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+
+<header>
+  <div class="logo">
+    <a href="index.html">
+      <img src="IMG/Logo.png" alt="Logo WikiArtistas">
+    </a>
+  </div>
+
+  <div class="busqueda">
+    <input type="text" id="search" placeholder="Buscar artista o género..."> 
+    <button type="button">🔍</button>
+  </div>
+
+  <ul class="menu">
+    <!-- Acordeón Generos -->
+    <li class="dropdown">
+      <button class="dropbtn">Géneros</button>
+      <div class="dropdown-content">
+        <a href="rock.html">Rock</a>
+        <a href="pop.html">Pop</a>
+        <a href="rap.html">Rap / Hip-Hop</a>
+      </div>
+    </li>
+
+    <li><a href="index.html#Novedades">Novedades</a></li>
+    <li><a href="index.html#Contactenos">Contáctenos</a></li>
+    <li><a href="index.html#SobreNosotros">Sobre nosotros</a></li>
+  </ul>
+</header>
+
+
+<main>
+
+
+<section class="info-genero">
+
+  <div class="genero">
+    <img src="IMG/Rap.png" alt="Generos">
+  </div>
+
+  <div class="genero-info">
+    <h2>Historia del Rap</h2>
+    <p>
+        El rap surgió en los barrios afroamericanos y latinos de Nueva York a finales de los años 70, especialmente en el Bronx, como parte de la cultura hip hop junto con el graffiti, el breakdance y el DJing. Al inicio era una forma de improvisación rítmica usada en fiestas callejeras, donde los MCs acompañaban los beats de los DJs con rimas habladas.
+    </p>
+ 
+    <p>
+        En los años 80 se consolidó con artistas como Grandmaster Flash, Run-D.M.C. y Public Enemy, que mezclaban ritmos potentes con letras sociales y políticas. En los 90, el rap vivió su época dorada con el auge de la costa este (Nas, The Notorious B.I.G.) y la costa oeste (Tupac, Dr. Dre, Snoop Dogg), además de la expansión del gangsta rap.
+    </p>
+
+
+    <p>
+        En los 2000, el género se volvió global con artistas como Eminem, Jay-Z, Kanye West y 50 Cent, que lo llevaron a lo más alto de las listas. Hoy, el rap es uno de los géneros más influyentes del mundo, fusionándose con trap, reguetón, pop y electrónica, con figuras como Kendrick Lamar, Drake, Travis Scott, Cardi B y Bad Bunny que mantienen su evolución.
+    </p>
+
+</section>
+
+<section class="artistas">
+  <h2>Artista representativo del Rap</h2>
+  <div class="artistas-container">
+
+    <a href="Tupac.html" class="artista-card">
+      <img src="IMG/2pac.webp" alt="tupac">
+      <p>Tupac</p>
+    </a>
+</section>
+
+</main>
+
+<footer class="footer">
+  <div class="footer-logo">
+    <img src="IMG/Logo.png" alt="Logo" />
+  </div>
+
+  <div class="footer-info">
+    <p>&copy; 2025 WikiArtistas. Todos los derechos reservados.</p>
+    <p>Contáctenos: Wiki.artistas227@gmail.com</p>
+  </div>
+
+  <div class="footer-redes">
+    <a href="#" target="_blank"><i class="fab fa-facebook-f"></i></a>
+    <a href="#" target="_blank"><i class="fab fa-twitter"></i></a>
+    <a href="#" target="_blank"><i class="fab fa-instagram"></i></a>
+    <a href="#" target="_blank"><i class="fab fa-linkedin-in"></i></a>
+  </div>
+</footer>
+
+
+<script>
+    const input = document.getElementById("search");
+    const elementos = document.querySelectorAll(".section"); // selecciona todos los bloques de texto
+
+    input.addEventListener("keyup", () => {
+      const filtro = input.value.toLowerCase();
+
+      elementos.forEach(el => {
+        const texto = el.textContent.toLowerCase();
+        el.style.display = texto.includes(filtro) ? "" : "none";
+      });
+    });
+</script>
+
+</body>
+</html>
